@@ -6,6 +6,7 @@ const AGENT = "VERSUS opera come agente ed è remunerato dai venditori.";
 const REVIEWED = "2026-11-07";
 const REVIEWED_NEW = "2026-11-07";
 const REVIEWED_COMPARATORE = "2026-11-10";
+const REVIEWED_GLOSSARIO = "2026-11-23";
 
 const A = "https://www.arera.it/atlante-per-il-consumatore";
 
@@ -234,7 +235,7 @@ export const GUIDE_PAGES: SeoPage[] = [
     footerLabel: "Voltura",
     title: "Voltura luce e gas: cos'è, documenti e tempi | VERSUS",
     description:
-      "Cos'è la voltura di luce e gas, chi la richiede, quali documenti servono, tempi e costi, e differenza dal subentro. Guida basata su ARERA.",
+      "Voltura di luce (energia elettrica) e gas: cos'è, chi la richiede, documenti, tempi, costi e differenza dal subentro. Guida basata su ARERA.",
     h1: "Voltura di luce e gas: cos'è e come si fa",
     intro:
       "La voltura è il cambio di intestatario di un contratto già attivo. Per il gas, ARERA la definisce come passaggio senza interruzione della fornitura e con lo stesso venditore. Per la luce la chiede il nuovo cliente. Secondo ARERA servono circa 5 giorni lavorativi per la luce, se non cambi venditore, e 4 per il gas. Questa guida è pubblicata da VERSUS, comparatore luce e gas, che ti fa confrontare gratis le offerte per la casa e per la partita IVA.",
@@ -332,9 +333,9 @@ export const GUIDE_PAGES: SeoPage[] = [
   {
     path: "/guida/subentro-luce-gas",
     footerLabel: "Subentro",
-    title: "Subentro luce e gas: quando serve e come si fa | VERSUS",
+    title: "Subentro gas e luce: quando serve e come si fa | VERSUS",
     description:
-      "Cos'è il subentro di luce e gas, quando serve al posto della voltura, documenti, tempi di riattivazione e costi. Guida basata su ARERA.",
+      "Subentro gas e luce: cos'è, quando serve al posto della voltura, documenti, tempi di riattivazione e costi. Guida basata su ARERA.",
     h1: "Subentro di luce e gas: quando serve",
     intro:
       "Il subentro è l'attivazione di una fornitura da parte di un nuovo cliente dopo che il precedente ha chiuso il contratto e il contatore è stato disattivato. Lo chiedi al venditore che scegli. Per la luce il distributore attiva di norma entro 5 giorni lavorativi, per il gas entro 10, secondo ARERA. Per il subentro puoi partire da VERSUS, comparatore luce e gas: indichi il tipo di fornitura e i consumi e vedi una stima della spesa mensile, IVA esclusa.",
@@ -860,8 +861,164 @@ export const GUIDE_PAGES: SeoPage[] = [
       { label: "Codice del consumo, art. 22 (Normattiva)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art22" },
       { label: "Codice del consumo, art. 23 (Normattiva)", url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206~art23" },
     ],
-    related: ["/guida/come-scegliere-offerta-luce-gas", "/guida/fine-tutela-mercato-libero", "/guida/cambio-fornitore-luce-gas"],
+    related: ["/guida/come-scegliere-offerta-luce-gas", "/guida/fine-tutela-mercato-libero", "/guida/cambio-fornitore-luce-gas", "/guida/glossario-luce-gas"],
     publishedOn: REVIEWED_COMPARATORE,
     reviewedOn: REVIEWED_COMPARATORE,
+  },
+  {
+    path: "/guida/glossario-luce-gas",
+    footerLabel: "Glossario",
+    title: "Glossario luce e gas: POD, PDR, kWh, Smc, PUN | VERSUS",
+    description:
+      "Glossario di luce e gas: cosa significano POD, PDR, kWh, Smc, PUN, PSV, PLACET e Scheda sintetica. Definizioni basate su ARERA e GME, senza prezzi.",
+    h1: "Glossario luce e gas: i termini di bolletta e contratto",
+    intro:
+      "Questo glossario spiega in poche righe i termini che trovi in bolletta, nel contratto e nelle offerte di luce e gas: dai codici POD e PDR all'unità Smc, dagli indici PUN e PSV alle offerte PLACET e alla Scheda sintetica. Le definizioni vengono da fonti ufficiali come ARERA e il GME e non riportano prezzi né valori degli indici, che cambiano di continuo. Per confrontare le offerte puoi usare VERSUS, comparatore luce e gas, che mostra quelle dei venditori con cui collaboriamo.",
+    sections: [
+      {
+        heading: "Consumo annuo e kWh",
+        paragraphs: [
+          "Il consumo annuo è il consumo di 12 mesi consecutivi, ricavato da letture o autoletture; se mancano i dati viene indicata una stima. Per la luce si misura in kWh (kilowattora): l'energia assorbita in un'ora da un apparecchio da 1 kW.",
+        ],
+      },
+      {
+        heading: "Dual fuel",
+        paragraphs: [
+          "È il tipo di offerta che comprende luce e gas insieme, indicato così anche dal Portale Offerte. Nelle offerte standard PLACET, però, luce e gas non possono stare nello stesso contratto.",
+        ],
+      },
+      {
+        heading: "Maggior tutela e tutela della vulnerabilità",
+        paragraphs: [
+          "Per la luce, dal 1 luglio 2024 la maggior tutela può essere scelta solo dai clienti vulnerabili; per il gas, dal gennaio 2024, il servizio di tutela è riservato ai clienti vulnerabili. Tra i criteri indicati da ARERA ci sono avere 75 anni o più, il bonus sociale e la disabilità riconosciuta dalla legge 104/92.",
+        ],
+      },
+      {
+        heading: "Mercato libero",
+        paragraphs: [
+          "È il mercato in cui scegli da quale venditore e a quali condizioni comprare luce e gas: le condizioni sono concordate tra le parti, non fissate da ARERA. Per la luce, secondo ARERA, passarci è gratuito e non interrompe la fornitura.",
+        ],
+      },
+      {
+        heading: "Oneri di sistema",
+        paragraphs: [
+          "Sono costi di interesse generale per il sistema elettrico e per il sistema gas, pagati dai clienti finali. Nella bolletta della luce sono una delle quattro voci indicate da ARERA, accanto a materia energia, trasporto e gestione del contatore, e imposte.",
+        ],
+      },
+      {
+        heading: "PDR (Punto di Riconsegna)",
+        paragraphs: [
+          "È un codice di 14 numeri che identifica il punto fisico in cui il gas naturale viene consegnato dal venditore e prelevato dal cliente finale. Non cambia se cambi venditore.",
+        ],
+      },
+      {
+        heading: "PLACET",
+        paragraphs: [
+          "Sta per Prezzo Libero A Condizioni Equiparate di Tutela. Sono offerte standard che ogni venditore deve includere per famiglie e piccole imprese, a prezzo fisso e a prezzo variabile, con durata indeterminata e condizioni economiche rinnovate ogni 12 mesi. ARERA ne fissa i termini contrattuali.",
+        ],
+      },
+      {
+        heading: "POD (Punto di Prelievo)",
+        paragraphs: [
+          "È un codice alfanumerico di 14 o 15 caratteri che inizia sempre con IT e identifica il punto fisico in cui l'energia viene consegnata dal venditore e prelevata dal cliente finale. Non cambia se cambi venditore.",
+        ],
+      },
+      {
+        heading: "Portale Offerte",
+        paragraphs: [
+          "È il portale pubblico previsto dalla legge 124/2017, realizzato e gestito da Acquirente Unico su disposizione di ARERA. Permette di confrontare gratis le offerte di luce, gas e dual fuel. Le informazioni sulle offerte sono fornite dai venditori, che ne sono gli unici responsabili.",
+        ],
+      },
+      {
+        heading: "Potenza impegnata",
+        paragraphs: [
+          "È il livello di potenza indicato nel contratto e reso disponibile dal venditore; ARERA parla tecnicamente di potenza contrattualmente impegnata. In bolletta è espressa in kW. Serve, insieme al consumo annuo, per confrontare le offerte luce.",
+        ],
+      },
+      {
+        heading: "Prezzo fisso e prezzo variabile",
+        paragraphs: [
+          "Con il prezzo fisso il prezzo dell'energia resta invariato per un periodo di tempo; con il prezzo variabile cambia in automatico a intervalli prestabiliti, seguendo un indice. Per le offerte variabili la Scheda sintetica indica il meccanismo di indicizzazione.",
+        ],
+      },
+      {
+        heading: "PSV (Punto di Scambio Virtuale)",
+        paragraphs: [
+          "È il punto virtuale in cui il gas si scambia e si trasferisce, gestito da Snam Rete Gas. Nelle offerte PLACET a prezzo variabile per il gas il riferimento è la media mensile del PSV giorno prima.",
+        ],
+      },
+      {
+        heading: "PUN Index GME",
+        paragraphs: [
+          "Il GME, gestore del mercato elettrico, lo definisce come il prezzo di riferimento dell'energia elettrica scambiata sul mercato del giorno prima (MGP), calcolato come media dei prezzi zonali ponderata per gli acquisti. Nelle pagine di ARERA sulle offerte PLACET luce l'indice è ancora indicato come PUN.",
+        ],
+      },
+      {
+        heading: "Scheda sintetica",
+        paragraphs: [
+          "È il documento che il venditore deve consegnarti prima della firma, con le condizioni principali del contratto e la spesa annua stimata. Riporta anche le modalità e gli oneri per il recesso.",
+        ],
+      },
+      {
+        heading: "Servizio a Tutele Graduali (STG)",
+        paragraphs: [
+          "È il servizio in cui, dal 1 luglio 2024, sono passati i clienti luce non vulnerabili che non avevano scelto il mercato libero. Dal 1 aprile 2027, secondo ARERA, non sarà più disponibile: chi non sceglie viene spostato, senza interruzioni, su un'offerta di mercato libero del suo venditore.",
+        ],
+      },
+      {
+        heading: "Smc e coefficiente C",
+        paragraphs: [
+          "Il contatore del gas misura i metri cubi (mc), ma in bolletta i consumi sono fatturati in standard metri cubi (Smc), riferiti a 15 °C e a 1.013,25 millibar. Gli Smc si ottengono moltiplicando i mc per il coefficiente correttivo C, definito per ogni località.",
+        ],
+      },
+      {
+        heading: "Confronta le offerte su VERSUS",
+        paragraphs: [
+          "Su VERSUS scegli luce, gas o luce e gas e inserisci i consumi: vedi una stima della spesa mensile, IVA esclusa. Confrontiamo le offerte dei venditori con cui collaboriamo, non tutte quelle disponibili sul mercato. VERSUS opera come agente ed è remunerato dai venditori. Per te il confronto è gratuito.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Che differenza c'è tra POD e PDR?",
+        a: "Il POD identifica il punto di prelievo della luce: è un codice di 14 o 15 caratteri che inizia con IT. Il PDR identifica il punto di riconsegna del gas: è un codice di 14 numeri. Nessuno dei due cambia se cambi venditore.",
+      },
+      {
+        q: "Che differenza c'è tra kW e kWh?",
+        a: "La potenza impegnata, cioè la potenza indicata nel contratto luce, è espressa in kW. Il kWh misura invece i consumi di energia elettrica. Per confrontare le offerte luce servono il consumo annuo in kWh e la potenza impegnata in kW, che trovi in bolletta.",
+      },
+      {
+        q: "Che differenza c'è tra mc e Smc?",
+        a: "Il contatore del gas misura i metri cubi (mc); in bolletta i consumi sono fatturati in standard metri cubi (Smc), che si ottengono con un coefficiente correttivo C definito per ogni località.",
+      },
+      {
+        q: "Dove trovo un glossario ufficiale della bolletta?",
+        a: "ARERA pubblica sul suo sito il Glossario dei termini della bolletta, con schede per la luce e per il gas, tra cui POD, PDR, kWh e Smc. Per i termini dei mercati elettrico e gas, come PUN e PSV, c'è anche il glossario del GME.",
+      },
+    ],
+    sources: [
+      { label: "ARERA, glossario dei termini della bolletta", url: "https://www.arera.it/bolletta/glossario-dei-termini" },
+      { label: "ARERA, glossario: POD", url: "https://www.arera.it/bolletta/glossario-dei-termini/dettaglio/pod" },
+      { label: "ARERA, glossario: PDR", url: "https://www.arera.it/bolletta/glossario-dei-termini/dettaglio/pdr" },
+      { label: "ARERA, glossario: kilowattora", url: "https://www.arera.it/bolletta/glossario-dei-termini/dettaglio/kilowattora" },
+      { label: "ARERA, glossario: potenza impegnata", url: "https://www.arera.it/bolletta/glossario-dei-termini/dettaglio/potenza-impegnata" },
+      { label: "ARERA, glossario: consumo annuo", url: "https://www.arera.it/bolletta/glossario-dei-termini/dettaglio/consumo-annuo" },
+      { label: "ARERA, glossario: standard metro cubo", url: "https://www.arera.it/bolletta/glossario-dei-termini/dettaglio/standard-metro-cubo" },
+      { label: "ARERA, glossario: coefficiente correttivo C", url: "https://www.arera.it/bolletta/glossario-dei-termini/dettaglio/coefficiente-correttivo-c" },
+      { label: "ARERA, glossario: mercato libero", url: "https://www.arera.it/bolletta/glossario-dei-termini/dettaglio/mercato-libero" },
+      { label: "ARERA, glossario: spesa per oneri di sistema", url: "https://www.arera.it/bolletta/glossario-dei-termini/dettaglio/spesa-per-oneri-di-sistema" },
+      { label: "ARERA, guida alla lettura delle voci di spesa", url: "https://www.arera.it/bolletta/guida-alla-lettura-delle-voci-di-spesa" },
+      { label: "ARERA, offerte standard PLACET", url: "https://www.arera.it/consumatori/offerte-standard-per-i-clienti-finali-placet" },
+      { label: "ARERA, cosa sono le offerte a prezzo variabile", url: "https://www.arera.it/atlante-per-il-consumatore/gas/il-mercato-dellenergia/le-offerte-commerciali/cosa-sono-le-offerte-a-prezzo-variabile" },
+      { label: "ARERA, fine della tutela per la luce", url: "https://www.arera.it/consumatori/fine-tutela-ele" },
+      { label: "ARERA, fine della tutela per il gas", url: "https://www.arera.it/consumatori/fine-tutela-gas-cosa-fare" },
+      { label: "ARERA, clienti vulnerabili e Servizio a Tutele Graduali", url: "https://www.arera.it/consumatori/clienti-vulnerabili-e-servizio-tutele-graduali-1" },
+      { label: "ARERA, il Portale Offerte", url: "https://www.arera.it/consumatori/il-portale-offerte" },
+      { label: "GME, PUN Index GME", url: "https://www.mercatoelettrico.org/it-it/Home/Pubblicazioni/Indici-GME/PUNIndexGme" },
+      { label: "GME, glossario", url: "https://www.mercatoelettrico.org/Home/Glossario" },
+    ],
+    related: ["/guida/come-funziona-comparatore-luce-gas", "/guida/come-scegliere-offerta-luce-gas", "/guida/fine-tutela-mercato-libero", "/guida/cambio-fornitore-luce-gas"],
+    publishedOn: REVIEWED_GLOSSARIO,
+    reviewedOn: REVIEWED_GLOSSARIO,
   },
 ];

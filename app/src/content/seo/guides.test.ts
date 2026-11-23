@@ -3,18 +3,19 @@ import { GUIDE_PAGES } from "./guides";
 
 const NEW_1107 = ["/guida/come-scegliere-offerta-luce-gas", "/guida/fine-tutela-mercato-libero"];
 const COMPARATORE = "/guida/come-funziona-comparatore-luce-gas";
-const NEW = [...NEW_1107, COMPARATORE];
+const GLOSSARIO = "/guida/glossario-luce-gas";
+const NEW = [...NEW_1107, COMPARATORE, GLOSSARIO];
 
 describe("guides registry", () => {
-  it("has the 7 guides, unique paths, footer labels and the dates", () => {
-    expect(GUIDE_PAGES).toHaveLength(7);
-    expect(new Set(GUIDE_PAGES.map((g) => g.path)).size).toBe(7);
+  it("has the 8 guides, unique paths, footer labels and the dates", () => {
+    expect(GUIDE_PAGES).toHaveLength(8);
+    expect(new Set(GUIDE_PAGES.map((g) => g.path)).size).toBe(8);
     for (const g of GUIDE_PAGES) {
       expect(g.footerLabel, g.path).toBeTruthy();
       expect(g.title.endsWith("| VERSUS"), g.path).toBe(true);
       expect(g.title.length, g.path).toBeLessThanOrEqual(60);
       expect(g.description.length, g.path).toBeLessThanOrEqual(160);
-      if (g.path === COMPARATORE) {
+      if (g.path === COMPARATORE || g.path === GLOSSARIO) {
         // checked on the day of the approved copy; same day for first publication and review
         expect(g.publishedOn, g.path).toMatch(/^2026-11-\d{2}$/);
         expect(g.reviewedOn, g.path).toBe(g.publishedOn);
