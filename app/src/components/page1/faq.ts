@@ -60,4 +60,12 @@ export const FAQ: { q: string; a: string }[] = [
     q: "Dove posso trovare un comparatore del prezzo del gas?",
     a: "Puoi usare il Portale Offerte di ARERA, che copre luce, gas e luce più gas, oppure un comparatore privato come VERSUS: scegli «Gas» e inserisci il consumo annuo in Smc, che trovi in bolletta.",
   },
+  {
+    q: "Posso usare VERSUS solo come comparatore gas o solo come comparatore luce?",
+    a: "Sì. Scegli se confrontare solo la luce, solo il gas oppure luce e gas insieme, e indica se la fornitura è per la casa o per la partita IVA. Se conosci già il consumo annuo puoi inserirlo tu; per le abitazioni, altrimenti, lo stimiamo noi.",
+  },
+  {
+    q: "Come funziona il confronto tariffe luce e gas su VERSUS?",
+    a: "Per confrontare le tariffe scegli la fornitura, indichi se è per la casa o per la partita IVA e inserisci i consumi: vedi le offerte con una stima della spesa mensile, IVA esclusa. Il confronto è gratuito. Confrontiamo le offerte dei venditori con cui collaboriamo, non tutte quelle disponibili sul mercato.",
+  },
 ];

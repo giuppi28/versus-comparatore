@@ -23,7 +23,7 @@ export function formatItalianDate(value: string): string {
 export const UPDATED_FLOOR = "2026-11-07";
 
 /** Last day the home text changed: bump when the home text changes / if the merge happens on a later day. Feeds the home dateModified, the home sitemap lastmod and llms.txt, never the offer-card dates. */
-export const HOME_CONTENT_UPDATED = "2026-11-10";
+export const HOME_CONTENT_UPDATED = "2026-11-23";
 
 /** Calendar day (YYYY-MM-DD, Europe/Rome) of a timestamp; null if unparseable. */
 function romeDay(value: string): string | null {
