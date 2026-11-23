@@ -1,5 +1,7 @@
 # Bozze fase 24: copy proposals for the next SEO/GEO round (nothing is built)
 
+**Approved by Giuseppe on 2026-11-23: items 1B, 2, 3, 5a, 5b** (his answer: "1B, 2, 3, 5a, 5b"). Not approved, do not build: 1A, 4, 4b, 5c. The approved copy between the `copy:start` / `copy:end` markers is built character for character.
+
 Prepared 2026-11-23. Proposals only: no code was touched, nothing committed. Giuseppe approves every visible text before it is built. Notes are English, customer copy is Italian and sits between `<!-- copy:start -->` and `<!-- copy:end -->`.
 
 Answer with the numbers you approve (for example: "1B, 2, 3, 4, 5b"). Priority: 1 = do first, 5 = skip unless you want it. "Visible" = changes text a visitor sees on a page (title and description are search-result text, not page text).
