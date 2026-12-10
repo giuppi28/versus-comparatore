@@ -1,4 +1,6 @@
-# Bozze fase 25: copy proposals from the freshness check of 2026-12-10 (nothing is built)
+# Bozze fase 25: copy proposals from the freshness check of 2026-12-10
+
+**Status 2026-12-10: Giuseppe approved items 1 and 2 ("tutto il resto ok. Procedi"); built in T25.4, copy byte-identical to this file (script check). The text below is kept as the record of what was approved.**
 
 Prepared 2026-12-10 from `docs/geo/evidence-2026-12-10/F1-freshness-2026-12-10.md`. Proposals only: no code was touched, nothing committed. Giuseppe approves every visible text before it is built. Notes are English, customer copy is Italian and sits between `<!-- copy:start -->` and `<!-- copy:end -->`.
 
