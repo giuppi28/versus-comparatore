@@ -40,7 +40,7 @@ describe("update dates floor", () => {
   it("homeModifiedDay is the later of the home content date and the latest offer update", () => {
     expect(homeModifiedDay([])).toBe(HOME_CONTENT_UPDATED);
     expect(homeModifiedDay(["2026-11-08T09:00:00Z"])).toBe(HOME_CONTENT_UPDATED);
-    expect(homeModifiedDay(["2026-12-03T09:00:00Z"])).toBe("2026-12-03");
+    expect(homeModifiedDay(["2026-12-15T09:00:00Z"])).toBe("2026-12-15");
     expect(offerUpdatedLabel(null)).toBe("Aggiornata il 7 novembre 2026");
   });
 });

@@ -26,8 +26,8 @@ function guideMarkdown(page: SeoPage, siteUrl: string): string[] {
 }
 
 /** Pure builder of /llms-full.txt: the llms.txt body plus the home FAQ, the home explainer and the guides in full. No offers pages, no prices. */
-export function buildLlmsFullTxt(siteUrl: string, suppliers: string[] | null): string {
-  const lines: string[] = [buildLlmsTxt(siteUrl, suppliers).trimEnd(), "", "## Domande frequenti", ""];
+export function buildLlmsFullTxt(siteUrl: string, suppliers: string[] | null, homeDay?: string): string {
+  const lines: string[] = [buildLlmsTxt(siteUrl, suppliers, homeDay).trimEnd(), "", "## Domande frequenti", ""];
   for (const item of FAQ) lines.push(`### ${item.q}`, "", item.a, "");
   lines.push(`## ${EXPLAINER_TITLE}`, "", EXPLAINER_INTRO, "");
   for (const b of EXPLAINER_BLOCKS) {

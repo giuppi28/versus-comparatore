@@ -31,3 +31,8 @@ Plain-language list of what the site does, base for Aldo's manual. Full spec: `P
 - Each guide links the other guides under "Continua a leggere", including "Come funziona un comparatore luce e gas"; the words "VERSUS, comparatore luce e gas" in the opening paragraph lead back to the home page.
 - The home page answers 15 frequent questions (three added on 2026-11-10: the best comparator, which company costs less, where to compare gas prices).
 - A wrong address shows an Italian "Pagina non trovata" page with a button back to the comparator.
+
+## Glossary, company block and more questions (Phase 24)
+- New guide "Glossario luce e gas" (`/guida/glossario-luce-gas`): 16 short definitions (POD, PDR, kWh, Smc, PUN, PSV, PLACET, Scheda sintetica and others) with 4 questions and the list of official sources (ARERA, GME). It is linked from the footer "Guide" row ("Glossario") and from the guide "Come funziona un comparatore luce e gas".
+- The home page says who runs the site in the block "Chi c'è dietro VERSUS" (company data as in the footer, how VERSUS is paid, which offers it compares, contact email).
+- The home page answers 17 frequent questions (two added on 2026-11-23: using VERSUS for gas only or luce only, how the comparison works).

@@ -19,7 +19,7 @@ Rule: every listing, schema block, `llms.txt` and page copies these values byte-
 | ✅ How VERSUS is paid | "VERSUS opera come agente ed è remunerato dai venditori." | Live results footnote, SPEC decision #31 |
 | ✅ Ordering | "In evidenza" offers first (commercial choice of VERSUS), then fixed offers by estimated monthly cost, then variable offers | Live results footnote, SPEC decision #18, #31 |
 | ✅ Active offer prices | As stored in the DB, 38 active offers; read them from the DB, never hard-code them | Aldo's approval reported by Giuseppe, 2026-11-05 |
-| ✅ Suppliers with active offers on 2026-11-05 | A2A Energia, Asti Energy, Edison Energia, Enegan, Enel Energia, Eni Plenitude, Estra Energia, Iren, Sentra Energia | Live `/offerte` payload; always read this list from the DB, never hard-code it |
+| ✅ Suppliers with active offers on 2026-12-10 | A2A Energia, Asti Energy, Edison Energia, Enegan, Enel Energia, Estra Energia, Iren, Onda Più, Sentra Energia (live `llms.txt`, read 2026-12-10; on 2026-11-05 the list had Eni Plenitude and no Onda Più) | Live `/offerte` payload; always read this list from the DB, never hard-code it |
 
 ## Unconfirmed: do not publish
 | Fact | Why | Who |

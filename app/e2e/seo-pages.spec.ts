@@ -143,15 +143,15 @@ test.describe("SEO pages (raw HTML)", () => {
     });
   }
 
-  test("the home stays indexable with its canonical, the sitemap lists it with the 7 guides", async ({ request }) => {
+  test("the home stays indexable with its canonical, the sitemap lists it with the 8 guides", async ({ request }) => {
     const html = await (await request.get("/")).text();
     expect(html).toMatch(/<link rel="canonical" href="https:\/\/[^"]+"/);
     expect(html).not.toMatch(/<meta name="robots" content="[^"]*noindex/);
     const sitemap = await (await request.get("/sitemap.xml")).text();
-    expect(sitemap.match(/<loc>/g)).toHaveLength(8);
+    expect(sitemap.match(/<loc>/g)).toHaveLength(9);
   });
 
-  test("home text block and the 15 FAQ rows are in the raw HTML, visible, with the copy rules (T19.4e)", async ({ request }) => {
+  test("home text block and the 17 FAQ rows are in the raw HTML, visible, with the copy rules (T19.4e)", async ({ request }) => {
     const html = await (await request.get("/")).text();
     const block = html.match(/<section[^>]*aria-labelledby="come-funziona-confronto"[\s\S]*?<\/section>/);
     expect(block, "home explainer section").not.toBeNull();
@@ -169,7 +169,7 @@ test.describe("SEO pages (raw HTML)", () => {
     // no new links from the home block (the footer Guide row already links the guides)
     expect(block![0]).not.toMatch(/<a /);
     const body = textOf(html);
-    expect(FAQ).toHaveLength(15);
+    expect(FAQ).toHaveLength(17);
     for (const f of FAQ) expect(body).toContain(f.a);
   });
 
@@ -188,7 +188,7 @@ test.describe("SEO pages (raw HTML)", () => {
     expect((await request.get("/guida/non-esiste")).status()).toBe(404);
   });
 
-  test("public pages link the 7 guides from the footer row and never the 4 offers pages (T19.4b)", async ({ request }) => {
+  test("public pages link the 8 guides from the footer row and never the 4 offers pages (T19.4b)", async ({ request }) => {
     for (const from of ["/", "/privacy", "/offerte", "/attivazione", "/grazie"]) {
       const html = await (await request.get(from)).text();
       expect(html, `${from} must have the footer guides row`).toContain('data-testid="footer-guides"');

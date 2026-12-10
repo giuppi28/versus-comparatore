@@ -56,4 +56,10 @@ export const EXPLAINER_BLOCKS: ExplainerBlock[] = [
       "Per confrontare le offerte servono il consumo annuo in kWh e la potenza impegnata in kW, che trovi in bolletta. Lo storico dei consumi è consultabile sul Portale Consumi di ARERA con SPID o CIE.",
     ],
   },
+  {
+    heading: "Chi c'è dietro VERSUS",
+    paragraphs: [
+      "Dietro VERSUS c'è KEHILA S.r.l.s., con sede legale in Via Umberto 326 B, 95055 San Pietro Clarenza (CT), partita IVA 06237360877, REA CT-481759, iscritta al registro imprese presso la CCIAA Sud Est Sicilia. VERSUS è un comparatore luce e gas online e gratuito per chi lo usa. VERSUS opera come agente ed è remunerato dai venditori. Confrontiamo le offerte dei venditori con cui collaboriamo, non tutte quelle disponibili sul mercato. Puoi scriverci a info@versuscomparatorelucegas.it.",
+    ],
+  },
 ];
