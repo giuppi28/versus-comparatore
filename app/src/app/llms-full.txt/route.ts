@@ -3,8 +3,8 @@ import { loadHomeModifiedDay } from "@/lib/seo/home-modified";
 import { SITE_URL } from "@/lib/seo/site";
 import { loadSupplierNames } from "@/lib/seo/supplier-names";
 
-// Supplier list and home date follow the admin area: re-read at most once an hour (a failed read keeps the last good version).
-export const revalidate = 3600;
+// Supplier list and home date follow the admin area: read them on every request, so a failed read affects that request only.
+export const dynamic = "force-dynamic";
 
 export async function GET() {
   const [suppliers, homeDay] = await Promise.all([loadSupplierNames(), loadHomeModifiedDay()]);
