@@ -4,10 +4,9 @@ import { SiteFooter, SiteHeader } from "@/components/brand";
 
 export const metadata: Metadata = {
   title: { absolute: "Pagina non trovata | VERSUS" },
-  robots: { index: false, follow: false },
 };
 
-/** Italian 404 for every unknown URL: same header and footer as the public pages. */
+/** Italian 404 (Next adds its own `noindex` robots meta to every not-found response: do not set a second one here) for every unknown URL: same header and footer as the public pages. */
 export default function NotFound() {
   return (
     <>

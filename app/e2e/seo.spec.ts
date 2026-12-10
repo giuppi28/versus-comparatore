@@ -81,7 +81,7 @@ test.describe("SEO (raw HTML)", () => {
     expect(res.headers()["content-type"]).toContain("text/plain");
     const body = await res.text();
     expect(body.startsWith("# VERSUS")).toBe(true);
-    expect(body).toContain("Ultimo aggiornamento: 2026-11-23");
+    expect(body).toContain("Ultimo aggiornamento: 2026-12-10");
     expect(body).toContain("KEHILA S.r.l.s.");
     expect(body).not.toMatch(/\+39|\b0\d{1,3}[ .]\d{3,4}[ .]\d{3,4}\b/);
   });

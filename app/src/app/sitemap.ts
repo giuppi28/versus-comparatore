@@ -5,6 +5,9 @@ import { SITE_URL } from "@/lib/seo/site";
 
 // Home + the 6 indexable guides (lastModified = the guide's reviewedOn). The 4 offers pages are noindex and a
 // sitemap must not list noindex URLs. The home lastModified is the later of the home content date and the latest active-offer update (see dates.ts).
+// Re-read at most once an hour; loadHomeModifiedDay never throws (falls back to HOME_CONTENT_UPDATED).
+export const revalidate = 3600;
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     { url: `${SITE_URL}/`, lastModified: await loadHomeModifiedDay() },

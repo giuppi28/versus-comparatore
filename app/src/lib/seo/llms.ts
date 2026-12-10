@@ -3,17 +3,19 @@ import { GUIDE_PAGES } from "@/content/seo/guides";
 import { HOME_CONTENT_UPDATED } from "./dates";
 import { ALL_SEO_PAGES } from "./pages";
 
-/** Derived, never typed by hand: the later of the newest guide `reviewedOn` and the home content date. */
-export const LLMS_LAST_UPDATE = [HOME_CONTENT_UPDATED, ...GUIDE_PAGES.map((g) => g.reviewedOn)].reduce((a, b) => (b > a ? b : a));
+/** Derived, never typed by hand: the later of the newest guide `reviewedOn` and the home date (same value as the home `dateModified`). */
+export function llmsLastUpdate(homeDay: string = HOME_CONTENT_UPDATED): string {
+  return [homeDay, ...GUIDE_PAGES.map((g) => g.reviewedOn)].reduce((a, b) => (b > a ? b : a));
+}
 
 /** Pure builder of /llms.txt. `suppliers` = real suppliers with at least one active offer (null = unavailable: section omitted). */
-export function buildLlmsTxt(siteUrl: string, suppliers: string[] | null): string {
+export function buildLlmsTxt(siteUrl: string, suppliers: string[] | null, homeDay: string = HOME_CONTENT_UPDATED): string {
   const lines: string[] = [
     "# VERSUS — comparatore luce e gas",
     "",
     "> VERSUS è un comparatore luce e gas online e gratuito per casa e partita IVA: si risponde a poche domande, si sceglie l'offerta e la si attiva online.",
     "",
-    `Ultimo aggiornamento: ${LLMS_LAST_UPDATE}`,
+    `Ultimo aggiornamento: ${llmsLastUpdate(homeDay)}`,
     "",
     "## Cosa fa VERSUS",
     "- Confronta le offerte di luce, gas o luce + gas presenti su VERSUS.",

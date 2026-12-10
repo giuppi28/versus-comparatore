@@ -21,8 +21,8 @@ describe("buildJsonLd", () => {
   });
 
   it("puts the same dateModified on WebSite and WebPage, defaulting to the home content date", () => {
-    expect((graph[1] as { dateModified: string }).dateModified).toBe("2026-11-23");
-    expect((graph[4] as { dateModified: string }).dateModified).toBe("2026-11-23");
+    expect((graph[1] as { dateModified: string }).dateModified).toBe("2026-12-10");
+    expect((graph[4] as { dateModified: string }).dateModified).toBe("2026-12-10");
     const custom = buildJsonLd(URL, "2026-12-03")["@graph"] as { dateModified?: string }[];
     expect(custom[1].dateModified).toBe("2026-12-03");
     expect(custom[4].dateModified).toBe("2026-12-03");
