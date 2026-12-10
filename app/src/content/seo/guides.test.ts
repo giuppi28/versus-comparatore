@@ -16,8 +16,8 @@ describe("guides registry", () => {
       expect(g.title.length, g.path).toBeLessThanOrEqual(60);
       expect(g.description.length, g.path).toBeLessThanOrEqual(160);
       if (g.path === COMPARATORE || g.path === GLOSSARIO) {
-        // checked on the day of the approved copy; same day for first publication and review
-        expect(g.publishedOn, g.path).toMatch(/^2026-11-\d{2}$/);
+        // same day for first publication and review (the glossary sources were re-read on its publication day)
+        expect(g.publishedOn, g.path).toMatch(g.path === GLOSSARIO ? /^2026-12-\d{2}$/ : /^2026-11-\d{2}$/);
         expect(g.reviewedOn, g.path).toBe(g.publishedOn);
       } else {
         expect(g.publishedOn, g.path).toBe(NEW_1107.includes(g.path) ? "2026-11-07" : "2026-11-05");
