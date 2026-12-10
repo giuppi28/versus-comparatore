@@ -5,6 +5,7 @@ const COVERAGE =
 const AGENT = "VERSUS opera come agente ed è remunerato dai venditori.";
 const REVIEWED = "2026-11-07";
 const REVIEWED_NEW = "2026-11-07";
+const REVIEWED_CAMBIO = "2026-12-10";
 const REVIEWED_COMPARATORE = "2026-11-10";
 const REVIEWED_GLOSSARIO = "2026-12-10";
 
@@ -49,6 +50,14 @@ const SRC_VULNERABLE = {
 const SRC_DELIBERA_58 = {
   label: "ARERA, delibera 58/2026/R/eel",
   url: "https://www.arera.it/atti-e-provvedimenti/dettaglio/26/58-26",
+};
+const SRC_DELIBERA_58_A1 = {
+  label: "ARERA, delibera 58/2026/R/eel, Allegato A1",
+  url: "https://www.arera.it/fileadmin/allegati/docs/26/58-2026-R-eel-ALLEGATO_A1.pdf",
+};
+const SRC_PORTALE_CAMBIO_ELE = {
+  label: "Portale Offerte, cambio fornitore energia elettrica",
+  url: "https://www.ilportaleofferte.it/portaleOfferte/it/cambio-fornitore-energia-elettrica-gestore-gas-luce.page",
 };
 const SRC_POD = {
   label: "ARERA, glossario: POD",
@@ -176,7 +185,7 @@ export const GUIDE_PAGES: SeoPage[] = [
         heading: "Quanto tempo ci vuole per il cambio?",
         paragraphs: [
           "Secondo la pagina di ARERA sul gas, il passaggio richiede di norma da uno a due mesi. I cambi decorrono il primo giorno del mese: se il venditore entrante avvia la procedura entro il giorno 10, il cambio avviene il primo giorno del mese successivo, altrimenti un mese dopo.",
-          "Per la luce ARERA ha approvato a marzo 2026 una procedura più rapida: la delibera 58/2026/R/eel prevede che la parte tecnica si svolga in 24 ore di un giorno lavorativo per i clienti domestici non morosi, e che l'intero cambio si concluda entro tre settimane al massimo. Prima di firmare chiedi al venditore quali tempi valgono per la tua pratica.",
+          "Per la luce ARERA ha approvato a marzo 2026 una procedura più rapida con la delibera 58/2026/R/eel, che si applica dal 1 dicembre 2026. Per i clienti domestici non morosi la parte tecnica del cambio si svolge in 24 ore di un giorno lavorativo, e l'intero cambio si conclude entro tre settimane al massimo. Dal 1 dicembre 2026 il venditore con cui hai firmato il contratto inoltra prima una richiesta preliminare al Sistema Informativo Integrato, e ne vieni informato nella tua area personale del Portale Offerte, a cui accedi con SPID o CIE. Se non sono rispettate tutte le condizioni previste dalla delibera, il cambio segue la procedura ordinaria, più lunga. Prima di firmare chiedi al venditore quali tempi valgono per la tua pratica.",
         ],
       },
       {
@@ -223,10 +232,10 @@ export const GUIDE_PAGES: SeoPage[] = [
         a: "Secondo le pagine di ARERA sul gas, per i clienti domestici il ripensamento dura 14 giorni se il contratto è firmato a distanza o fuori dai locali del venditore, e 30 giorni in caso di visita a domicilio non richiesta.",
       },
     ],
-    sources: [SRC_SWITCH_HOW, SRC_RECESSO_ELE, SRC_SWITCH_COST_ELE, SRC_RECESSO_GAS, SRC_SWITCH_INTERRUPT_GAS, SRC_SWITCH_TIME, SRC_DELIBERA_58, SRC_VULNERABLE, SRC_POD, SRC_PDR, SRC_PORTALE],
+    sources: [SRC_SWITCH_HOW, SRC_RECESSO_ELE, SRC_SWITCH_COST_ELE, SRC_RECESSO_GAS, SRC_SWITCH_INTERRUPT_GAS, SRC_SWITCH_TIME, SRC_DELIBERA_58, SRC_DELIBERA_58_A1, SRC_PORTALE_CAMBIO_ELE, SRC_VULNERABLE, SRC_POD, SRC_PDR, SRC_PORTALE],
     related: ["/guida/voltura-luce-gas", "/guida/subentro-luce-gas", "/guida/come-funziona-comparatore-luce-gas", "/guida/come-scegliere-offerta-luce-gas"],
     publishedOn: "2026-11-05",
-    reviewedOn: REVIEWED,
+    reviewedOn: REVIEWED_CAMBIO,
   },
 
   // ---------------------------------------------------------------------
